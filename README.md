@@ -31,9 +31,7 @@ Les machines d'origine appartiennent à leurs fabricants. Aucun lien avec eux.
 
 ## La collection N°006
 
-Numérotée à partir de la date de naissance de Touf : **06/06/2002** (06 juin = 006).
-
-| Plugin | Machine | Position |
-|---|---|---|
-| Grand-mère | Moog Grandmother | Bêta |
-| Reine Mère | Moog Matriarch | Bêta |
+| Plugin | Position |
+|---|---|
+| Grand-mère | Bêta |
+| Reine Mère | Bêta |
