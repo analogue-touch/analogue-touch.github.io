@@ -44,7 +44,7 @@ button.zone{border:0;padding:0;margin:0;background:none;font:inherit;color:inher
 .zone.sonne .forme{background-color:#5A4020}
 .zone.doux:hover .forme,.zone.doux:focus-visible .forme,.zone.doux.sonne .forme,.zone.doux[data-choisie] .forme{background-color:#2E2010}
 .cache{visibility:hidden}
-.niveau{position:absolute;left:408.0px;top:204.0px;width:895.5px;height:336.0px;background:url(assets/niveau.webp) 0 0/7164.0px 336.0px no-repeat;image-rendering:pixelated;pointer-events:none;visibility:hidden}
+.niveau{position:absolute;left:408.0px;top:204.0px;width:895.5px;height:324.0px;background:url(assets/niveau.webp) 0 0/7164.0px 324.0px no-repeat;image-rendering:pixelated;pointer-events:none;visibility:hidden}
 .niveau.joue{visibility:visible}
 .bobines{position:absolute;left:1168.5px;top:253.5px;width:111.0px;height:79.5px;background:url(assets/bobines.webp) 0 0/666.0px 79.5px no-repeat;image-rendering:pixelated;pointer-events:none;visibility:hidden}
 .bobines.joue{visibility:visible;animation:bobines .6s steps(6) infinite}
@@ -199,7 +199,7 @@ html,body{height:100%;overflow:hidden}
 <main class="ecran {{ classeVue }}" id="ecran">
 <div style="position: relative; width: 1440px; height: 810px; overflow: hidden; background: #120E0C">
   <h1 class="lecteur">Analogue Touch : la régie</h1>
-  <img src="assets/regie.webp" alt="La régie d'Analogue Touch, disposée en U : au fond un mur de briques et deux grandes enceintes, devant lui la console à seize voies dans un meuble plein avec deux baies de rack ; à gauche deux synthés sur un pied tourné vers la console ; à droite un rack studio avec Six-Trente en haut, un magnétophone à bobines posé dessus et un casque accroché ; au premier plan le fauteuil et une desserte avec un carnet et un pot à pourboires." width="1440" height="810" style="display: block; width: 1440px; height: 810px; image-rendering: pixelated">
+  <img src="assets/regie.webp" alt="La régie d'Analogue Touch, disposée en U : au fond un mur de briques et deux grandes enceintes, devant lui la console à seize voies dans un meuble plein avec deux baies de rack ; à gauche deux synthés sur un pied tourné vers la console ; à droite un rack studio avec Six-Trente en haut et le Vautour juste dessous, un magnétophone à bobines posé dessus et un casque accroché ; au premier plan le fauteuil et une desserte avec un carnet et un pot à pourboires." width="1440" height="810" style="display: block; width: 1440px; height: 810px; image-rendering: pixelated">
   <div class="niveau {{ classeLecture }}" ref="{{ poserNiveau }}" aria-hidden="true"></div>
   <div class="bobines {{ classeLecture }}" aria-hidden="true"></div>
   <div class="trajet {{ classeTrajet }}" ref="{{ poserTrajet }}" aria-hidden="true"></div>
@@ -223,7 +223,8 @@ html,body{height:100%;overflow:hidden}
     <button type="button" class="zone" onClick="{{ allerPourboire }}" ref="{{ poserZonePourboire }}" aria-label="Le pot à pourboires" style="left: 990px; top: 526px; width: 89px; height: 115px"><span class="forme" style="clip-path: path('M1 1 L88 1 L88 114 L1 114 Z')"></span><span class="etiquette" aria-hidden="true">POURBOIRE <span class="fl fl-d" aria-hidden="true"></span></span></button>
     <button type="button" class="zone doux bientot" onClick="{{ secouer }}" aria-disabled="true" aria-label="La console, bientôt" style="left: 418px; top: 305px; width: 604px; height: 115px"><span class="forme" style="clip-path: path('M58 1 L546 1 L546 31 L58 31 Z M11 113 L593 113 L548 32 L56 32 Z M0 115 L604 115 L598 113 L6 113 Z')"></span><span class="etiquette" aria-hidden="true">LA CONSOLE · BIENTÔT</span></button>
     <button type="button" class="zone gauche doux bientot" onClick="{{ secouer }}" aria-disabled="true" aria-label="Six-Trente, bientôt" style="left: 1086px; top: 374px; width: 227px; height: 86px"><span class="forme" style="clip-path: path('M1 0 L227 47 L227 86 L1 29 Z')"></span><span class="etiquette" aria-hidden="true">SIX-TRENTE · BIENTÔT</span></button>
-    <button type="button" class="zone gauche doux bientot" onClick="{{ secouer }}" aria-disabled="true" aria-label="Le rack, bientôt" style="left: 1086px; top: 406px; width: 227px; height: 185px"><span class="forme" style="clip-path: path('M1 0 L227 57 L227 122 L1 49 Z M1 51 L227 126 L227 184 L1 95 Z')"></span><span class="etiquette" aria-hidden="true">LE RACK · BIENTÔT</span></button>
+    <button type="button" class="zone gauche doux bientot" onClick="{{ secouer }}" aria-disabled="true" aria-label="Le Vautour, bientôt" style="left: 1086px; top: 406px; width: 227px; height: 107px"><span class="forme" style="clip-path: path('M1 0 L227 57 L227 107 L1 37 Z')"></span><span class="etiquette" aria-hidden="true">LE VAUTOUR · BIENTÔT</span></button>
+    <button type="button" class="zone gauche doux bientot" onClick="{{ secouer }}" aria-disabled="true" aria-label="Le rack, bientôt" style="left: 1086px; top: 447px; width: 227px; height: 144px"><span class="forme" style="clip-path: path('M1 0 L227 72 L227 143 L1 54 Z')"></span><span class="etiquette" aria-hidden="true">LE RACK · BIENTÔT</span></button>
     <button type="button" class="zone dessous doux bientot" onClick="{{ secouer }}" aria-disabled="true" aria-label="Huit et Neuf, bientôt" style="left: 94px; top: 472px; width: 277px; height: 121px"><span class="forme" style="clip-path: path('M1 75 L116 36 L174 48 L62 91 Z M62 91 L174 48 L174 75 L62 121 Z M135 30 L221 1 L276 10 L194 41 Z M194 41 L276 10 L276 33 L194 67 Z')"></span><span class="etiquette" aria-hidden="true">HUIT · NEUF · BIENTÔT</span></button>
   </nav>
 
