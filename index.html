@@ -184,6 +184,9 @@ html,body{height:100%;overflow:hidden}
   .defile.fiche .enlecture{position:fixed;top:64px;z-index:5}
 }
 </style>
+<link rel="alternate" hreflang="fr" href="https://analogue-touch.github.io/">
+<link rel="alternate" hreflang="en" href="https://analogue-touch.github.io/en/">
+<style>.langue{position:fixed;right:14px;top:14px;z-index:6;font-size:14px;padding:8px 12px 7px}</style>
 </head>
 <body>
 <noscript><p class="scotch" style="position:fixed;left:16px;right:16px;top:40%;z-index:9;text-align:center">LA RÉGIE A BESOIN DE JAVASCRIPT. LE CODE EST SUR GITHUB.COM/ANALOGUE-TOUCH</p></noscript>
@@ -283,10 +286,10 @@ html,body{height:100%;overflow:hidden}
         <ol>
           <li>Télécharge le zip de la bêta : <a href="https://github.com/analogue-touch/grandmere/releases/download/v0.1-beta/Grandmere-0.1-beta-windows-x64.zip" target="_blank" rel="noopener"><span class="mot">Grand-mère</span></a> ou Reine Mère <span class="indispo">(bientôt)</span>.</li>
           <li>Dézippe-le : tu obtiens un dossier <b>Grandmere.vst3</b> ou <b>Reine Mere.vst3</b>.</li>
-          <li>Copie ce dossier entier dans :<br><span class="chemin">C:\Program Files\Common Files\VST3</span><br>Windows peut te demander d'être administrateur pour écrire dans ce dossier.</li>
+          <li>Copie ce dossier entier dans :<br><span class="chemin">%LOCALAPPDATA%\Programs\Common\VST3</span><br>Sans droits d'administrateur. Pour tous les comptes : <span class="chemin">C:\Program Files\Common Files\VST3</span> (droits d'administrateur).</li>
           <li>Relance la recherche de plugins dans ton logiciel de musique.</li>
         </ol>
-        <p class="note">Sur Mac : plus tard.</p>
+        <p class="note">Le plugin n'est pas signé : si Windows SmartScreen proteste, fais un clic droit sur le zip, Propriétés, coche « Débloquer », puis dézippe. Sur Mac : plus tard.</p>
         <span class="folio" aria-hidden="true">3</span></div>
         <div class="page droite">
         <h2>ELLE N'APPARAÎT PAS ?</h2>
@@ -310,7 +313,7 @@ html,body{height:100%;overflow:hidden}
         <div class="page droite">
         <h2>CE QU'IL FAUT SAVOIR</h2>
         <p>Ce n'est pas un produit officiel ni une copie du code d'origine : aucun lien avec les fabricants. C'est une bêta, faite avec Claude, une IA, puis écoutée et relue par moi.</p>
-        <p><b>Ce que l'IA a coûté :</b> [jetons à relever].</p>
+        <p><b>Ce que l'IA a coûté :</b> je ne l'ai pas encore relevé, et je le dirai ici quand ce sera fait.</p>
         <p><span class="mot">Grand-mère</span> tourne sur 5,6 % d'un cœur de processeur à 48 kHz, mesuré le 18/11/2026.</p>
         <p><a href="https://github.com/analogue-touch" target="_blank" rel="noopener">Le code, les mesures et les décisions sont sur GitHub <span class="fl fl-hd" aria-hidden="true"></span><span class="lecteur"> (nouvel onglet)</span></a></p>
         <span class="folio" aria-hidden="true">6</span></div>
@@ -371,6 +374,7 @@ html,body{height:100%;overflow:hidden}
 </main>
 </div>
 </div>
+<a class="scotch langue" href="en/" hreflang="en" lang="en" aria-label="Read this site in English">EN</a>
 <p class="scotch glisse" id="glisse" aria-hidden="true"><span class="fl fl-g"></span> GLISSE POUR REGARDER <span class="fl fl-d"></span></p>
 <script src="dc-autonome.js"></script>
 <script>

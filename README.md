@@ -5,7 +5,7 @@ help of an AI. It lives at https://analogue-touch.github.io
 
 The site is a pixel-art studio control room, on a single page. You move around by clicking the
 machines: the camera travels to them. The work notebook on the side table keeps the installation
-steps, the method and the logbook. (The page itself is in French for now.)
+steps, the method and the logbook. The site is in French and in English ([English version](https://analogue-touch.github.io/en/)).
 
 ## The plugins
 
@@ -41,6 +41,12 @@ instead, and I'll fix it at the source.
 
 - A problem with a plugin: [open an issue on the plugin's repository](https://github.com/analogue-touch/grandmere/issues).
 - A problem with the site (a typo, a broken link, a display bug): open an issue here.
+
+## Licenses
+
+- The code (`index.html`, `dc-autonome.js`, `404.html`): [GNU AGPL v3](LICENSE).
+- The images in `assets/` and the texts: [CC BY-SA 4.0](LICENSE-ASSETS.md).
+- The audio demos in `assets/` are renders of the plugins themselves and follow the same terms as the images.
 
 ## Credits
 

@@ -5,7 +5,7 @@ avec l'aide d'une IA. Il est en ligne ici : https://analogue-touch.github.io
 
 Le site est une régie de studio en pixel art, sur une seule page. On s'y déplace en cliquant sur les
 machines : la caméra va jusqu'à elles. Le carnet de travail, posé sur la desserte, garde
-l'installation, la méthode et le journal.
+l'installation, la méthode et le journal. Le site existe en français et en [anglais](https://analogue-touch.github.io/en/).
 
 ## Les plugins
 
@@ -41,6 +41,12 @@ et je corrigerai à la source.
 
 - Un souci avec un plugin : [ouvre un ticket sur le dépôt du plugin](https://github.com/analogue-touch/grandmere/issues).
 - Un souci avec le site (faute, lien cassé, défaut d'affichage) : ouvre un ticket ici.
+
+## Licences
+
+- Le code (`index.html`, `dc-autonome.js`, `404.html`) : [GNU AGPL v3](LICENSE).
+- Les images de `assets/` et les textes : [CC BY-SA 4.0](LICENSE-ASSETS.md).
+- Les extraits sonores de `assets/` sont des rendus des plugins eux-mêmes, aux mêmes conditions que les images.
 
 ## Qui
 
