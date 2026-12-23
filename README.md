@@ -12,7 +12,7 @@ steps, the method and the logbook. The site is in French and in English ([Englis
 | Plugin | Status | Code and downloads |
 |---|---|---|
 | Grand-mère, a semi-modular synthesizer | Beta | [analogue-touch/grandmere](https://github.com/analogue-touch/grandmere) |
-| Reine Mère, a second synthesizer | Beta, not released yet | coming |
+| Reine Mère, a second synthesizer | In progress, not released yet | coming |
 
 All of them are free and open source. If you'd like to give something back, you can leave a tip on my
 Ko-fi page, "Touf - Analogue-touch".

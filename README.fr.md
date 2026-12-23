@@ -12,7 +12,7 @@ l'installation, la méthode et le journal. Le site existe en français et en [an
 | Plugin | État | Code et téléchargements |
 |---|---|---|
 | Grand-mère, un synthétiseur semi-modulaire | Bêta | [analogue-touch/grandmere](https://github.com/analogue-touch/grandmere) |
-| Reine Mère, un second synthétiseur | Bêta, pas encore publié | bientôt |
+| Reine Mère, un second synthétiseur | En chantier, pas encore publié | bientôt |
 
 Ils sont tous gratuits et libres. Si tu veux donner un coup de pouce, tu peux laisser un pourboire sur
 ma page Ko-fi, « Touf - Analogue-touch ».
